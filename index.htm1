@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا</title>
+<style>
+  body { font-family: Arial, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; background-color: #f0f0f0; }
+  h1 { margin-bottom: 20px; }
+  .button { display: block; width: 200px; padding: 15px; margin: 10px; text-align: center; text-decoration: none; color: white; border-radius: 8px; font-size: 18px; }
+  .instagram { background-color: #E1306C; }
+  .facebook { background-color: #3b5998; }
+  .whatsapp { background-color: #25D366; }
+</style>
+</head>
+<body>
+<h1>تواصل معنا</h1>
+<a href="https://www.instagram.com/trans.porterline" class="button instagram" target="_blank">Instagram</a>
+<a href="https://www.facebook.com/share/1DzmecpgcR/" class="button facebook" target="_blank">Facebook</a>
+<a href="https://wa.me/9647722222999" class="button whatsapp" target="_blank">WhatsApp / اتصل</a>
+</body>
+</html>
